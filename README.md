@@ -1,2 +1,5 @@
-# digital-image-processing-coursework
-数字图像处理课程作业 · 小狗图像 VAE 重建与 PixArt-α 文生图对照
+# 数字图像处理课程作业
+
+小狗照片的 VAE 重建与 PixArt-α 文生图对照实验。
+
+[阅读实验说明与复现步骤](./%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/README.md)

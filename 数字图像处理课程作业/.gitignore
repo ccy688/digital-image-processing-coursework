@@ -1,0 +1,5 @@
+/inputs/
+/results/
+/.venv/
+__pycache__/
+.DS_Store
